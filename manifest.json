@@ -1,0 +1,23 @@
+{
+  "name": "断箭 载具伤害计算器",
+  "short_name": "断箭计算器",
+  "description": "Broken Arrow 游戏载具伤害模拟 — 动能弹 & 化学能弹伤害计算",
+  "start_url": ".",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0f1923",
+  "theme_color": "#d97833",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
